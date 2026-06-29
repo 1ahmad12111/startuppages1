@@ -2,7 +2,7 @@ const STARTUP_URLS = [
   "https://www.apple.com",
   "https://www.paypal.com",
   "https://www.icloud.com",
-  "https://www.whois.net"
+  "https://www.whoer.net"
 ];
 
 chrome.runtime.onStartup.addListener(() => {
