@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Startup Pages Opener",
+  "version": "1.0",
+  "description": "Automatically opens your favorite URLs when Chrome starts.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Startup Pages Opener"
+  }
+}
